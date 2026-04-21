@@ -21,7 +21,7 @@ wandb
 timm>=0.9.0          # pretrained models
 scikit-learn>=1.0.0  # for data splitting
 tifffile>=2021.1.1   # for TIFF image support
-Pillow>=8.0.0        # for image processing
+Pillow>=12.2.0        # for image processing
 
 # --------- others --------- #
 rootutils       # standardizing the project root setup
